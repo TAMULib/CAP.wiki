@@ -1,4 +1,4 @@
-* [Schema Usage]
+* [[Schema Usage]]
 * CRUD on Schemas
 * Repository View Usage
 * CRUD on Repository Views
