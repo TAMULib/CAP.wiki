@@ -7,7 +7,7 @@ Schema management is handled within the "Schema Management" tab of the administr
 
 It consist of a tabular display of all Schemas registered with your instance of CAP. This tabular display includes the "New" button for registering new schemas with your instance of CAP. For each registered schema you will see: the name, followed parenthetically by the abbreviation assigned to that schema; the namespace, which must resolve to an actual RDF Schema; the number of properties present in the particular schema; and finally a series of actions which may be performed on a per schema basis--namely to edit or delete the schema in question.
 
-## Creation
+## Creating
 
 In order to register a new schema with CAP, you must open the "Create Schema Modal," by clicking the "New" button found at the top of the Schema Management table. Once the model is open you will be presented with the following modal:
 
@@ -29,7 +29,7 @@ If you would like to select all of the properties within the RDF at your target 
 
 In order to edit a Schema that has already been registered with CAP you must select the pencil icon from the action column of the Schema Management Table. This will open the Schema Editing Modal. The modal will behave in the same manor as the Schema Creation Modal, but will be pre-populated with the data from the Schema you have selected.
 
-## Deletion
+## Deleting
 
 If you would like to remove a schema from CAP you may do so by clicking the trash can icon from the action column of the Schema Management Table. Once this is clicked you will be presented with the following confirmation modal:
 
