@@ -17,12 +17,12 @@
 
 ## Editing
 
-[[images/screenshots/RepositoryManagement.png|Repository Management]]
+[[RepositoryViewEditModal.png|Repository View Edit Modal]]
 
 
 ## Deleting
 
-[[images/screenshots/RepositoryManagement.png|Repository Management]]
+[[images/screenshots/RepositoryViewDeleteModal.png|Repository View Delete Modal]]
 
 ## Tips
 
