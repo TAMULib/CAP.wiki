@@ -1,10 +1,10 @@
-* Define Properties
-* Meta Data CRUD
-* Children Container CRUD
-* Context Menu
-* Versioning
-* Transactions
-* Advanced Query
+## Properties
+## Metadata
 
+* Add Metadata
+* Edit Metadata
+* Remove Metadata
+
+* [[Context Menu]]
 * [[Repository View Containers]]
 * [[Repository View Resources]]
