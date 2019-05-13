@@ -17,7 +17,7 @@
 
 ## Editing
 
-[[RepositoryViewEditModal.png|Repository View Edit Modal]]
+[[images/screenshots/RepositoryViewEditModal.png|Repository View Edit Modal]]
 
 
 ## Deleting
