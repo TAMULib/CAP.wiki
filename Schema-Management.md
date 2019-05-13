@@ -15,6 +15,6 @@
 
 * Deletion
 
-*NEED SCREENSHOT*
+[[images/screenshots/SchemaDeletion.png|Schema Deletion]]
 
 * Tips
