@@ -5,7 +5,7 @@ There are two main types of interface within the Repository View Context, and ea
 * [[Repository View Containers]]
 * [[Repository View Resources]]
 
-Repository View Context have a [[Context Menu]] with options both common to all contexts and some that are specific to containers or resources.
+The Repository View Context has a [[Context Menu]] with options both common to all context interfaces and some that are specific to containers or resources respectively.
 
 ## Breadcrumbs
 
