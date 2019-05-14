@@ -56,6 +56,11 @@ Selecting the delete option from the context menu will result in this confirmati
 
 ### Fixity
 
+[[images/screenshots/RepositoryViewContextResourceFixityStateOne.png | Repository View Context Resource Fixity State One]]
+
+[[images/screenshots/RepositoryViewContextResourceFixityStateTwo.png | Repository View Context Resource Fixity State Two]]
+
+
 ### Download
 
 ## Admin Actions
