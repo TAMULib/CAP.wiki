@@ -2,7 +2,7 @@ In CAP a resource is much like a container, but it does not have a list of child
 
 ## Resource Viewer
 
-[[images/screenshots/RepositoryViewContextResourceViewer.ping | Repository View Context Resource Viewer]]
+[[images/screenshots/RepositoryViewContextResourceViewer.png | Repository View Context Resource Viewer]]
 
 The Resource Viewer has the ability to expand and collapse by click the double arrow button which appears over the previewed image when you mouse is hovering over it.
 
@@ -10,6 +10,6 @@ The resource viewer may look slightly different depending on the file type of th
 
 ### Hamburger Menu
 
-  [[images/screenshots/RepositoryViewContextResourcePreviewHamburger.ping | Repository View Context Resource Preview Hamburger]]
+  [[images/screenshots/RepositoryViewContextResourcePreviewHamburger.png | Repository View Context Resource Preview Hamburger]]
 
 The resource viewer has a dedicated context menu exposed by clicking the hamburger menu icon at bottom of the viewer. This menu has many disabled options which have not been implemented in CAP. It also exposes the ability copy to your clipboard the URL to the particular resource, or the URL to the IIIF Manifest in which that resource appears.
