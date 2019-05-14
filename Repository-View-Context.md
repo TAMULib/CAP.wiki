@@ -1,6 +1,6 @@
 After a Repository View is created it can be viewed and interacted with via the Repository View Context. This interface allows for browsing an IRs containers and resources, and the metadata and properties associated with each.
 
-There are two main types of interface with the Repository View Context, and each has unique behaviors:
+There are two main types of interface within the Repository View Context, and each has unique behaviors:
 
 * [[Repository View Containers]]
 * [[Repository View Resources]]
