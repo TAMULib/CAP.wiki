@@ -54,18 +54,34 @@ Selecting the delete option from the context menu will result in this confirmati
 
 ## Resource Actions
 
+Resource actions are those actions which can be performed solely when viewing a resource.
+
 ### Fixity
+
+The fixity of the resource in question can be confirmed using the fixity action.
 
 [[images/screenshots/RepositoryViewContextResourceFixityStateOne.png | Repository View Context Resource Fixity State One]]
 
+Clicking the fixity action will result in this modal. Clicking the check fixity button will result in a fixity check being run against the resource.
+
 [[images/screenshots/RepositoryViewContextResourceFixityStateTwo.png | Repository View Context Resource Fixity State Two]]
 
+Once the check has been completed the results will be displayed within the fixity modal. The Message Digest is the fixity hash, and this can be copied to the clipboard via the clip board button at the end of the hash.
 
 ### Download
 
+Clicking the download button will result in your system file location dialogue, giving you the opportunity to choose where the resource will be downloaded to.
+
 ## Admin Actions
+
+Admin actions are action available for both resources and containers, but only for those users with administrative privileges.
 
 ### Advanced Update
 
+[[images/screenshots/RepositoryViewCOntextAdvancedQueryModal.png | Repository View Context Advanced Query Modal]]
+
+The advanced query action results in the advanced query modal appearing. From this modal you can issue SPRQL queries directly against the IR. It is recommended that this feature be used with caution, as these queries are issued directly, with not validation.
+
 ### Admin Settings
 
+This action returns the user to the administrative interface, where repository views and schemas may be managed.
