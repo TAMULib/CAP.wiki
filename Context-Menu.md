@@ -48,7 +48,9 @@ Currently the move, migrate and export options are disabled, as they have not ye
 
 ### Delete
 
+[[images/screenshots/RepositoryViewContextConfirmDelete.png| Repository View Context Confirm Delete]]
 
+Selecting the delete option from the context menu will result in this confirmation modal. Confirming deletion will remove the container or resource in question and return the user to the parent container.
 
 ## Resource Actions
 
