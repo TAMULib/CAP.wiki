@@ -11,7 +11,7 @@ Repository View Context have a [[Context Menu]] with options both common to all 
 
 [[images/screenshots/RepositoryViewContextBreadcrumbs.png|Repository View Context Breadcrumbs]]
 
-Each page in the Repository View Context will display a breadcrumb navigation which displays you current position within the IR being viewed. Each entry within the breadcrumbs is a navigable link, save the last which is displayed prominently and serves as the title for the current page.
+Each page in the Repository View Context will display a breadcrumb navigation which displays your current position within the IR being viewed. Each entry within the breadcrumbs is a navigable link, save the last which is displayed prominently and serves as the title for the current page.
 
 ## Properties
 
