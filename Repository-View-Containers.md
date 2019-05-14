@@ -39,6 +39,7 @@ A resource can be added using the "Actions" drop down at the top of the Resource
 Once this option is selected the Upload Resource modal will appear. It contains a select button which will initiate a file selector dialogue.
 
 [[images/screenshots/RepositoryViewContextContainerAddResourceModalStateTwo.png | Repository View Context Container Add Resource Modal State Two]]
+
 Once a file is selected a preview is displayed along with a brief description of the selected file.
 
 At this point the "Upload" button can be clicked, confirming the uploading of the selected file as a new resource.
